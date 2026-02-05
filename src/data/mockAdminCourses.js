@@ -1,0 +1,107 @@
+
+export const mockAdminCourses = [
+  {
+    id: 1,
+    nombre: 'Full Stack Moderno 2025',
+    descripcion: 'Domina el desarrollo web completo con las tecnologías más demandadas del mercado. React, Node.js y más.',
+    instructor: 'Carlos Hernández',
+    nivel: 'advanced',
+    duracion: 120,
+    estudiantes: 1250,
+    estado: 'published',
+    fechaCreacion: '2024-12-15',
+    precio: 299,
+    imagen: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=2070&auto=format&fit=crop'
+  },
+  {
+    id: 2,
+    nombre: 'React Pro+ Hooks y Next.js',
+    descripcion: 'Conviértete en experto en React y Next.js con técnicas avanzadas de optimización y SSR.',
+    instructor: 'Elena Rodríguez',
+    nivel: 'advanced',
+    duracion: 80,
+    estudiantes: 850,
+    estado: 'published',
+    fechaCreacion: '2025-01-10',
+    precio: 249,
+    imagen: 'https://images.unsplash.com/photo-1587620962725-abab7fe55159?q=80&w=2031&auto=format&fit=crop'
+  },
+  {
+    id: 3,
+    nombre: 'Introducción a Python para Data Science',
+    descripcion: 'Aprende los fundamentos de Python y bibliotecas como Pandas y NumPy.',
+    instructor: 'Michael Chen',
+    nivel: 'beginner',
+    duracion: 45,
+    estudiantes: 2100,
+    estado: 'published',
+    fechaCreacion: '2024-11-20',
+    precio: 199,
+    imagen: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=2070&auto=format&fit=crop'
+  },
+  {
+    id: 4,
+    nombre: 'UX/UI Design Masterclass',
+    descripcion: 'Aprende a diseñar interfaces de usuario intuitivas y experiencias de usuario memorables.',
+    instructor: 'Laura Martínez',
+    nivel: 'intermediate',
+    duracion: 60,
+    estudiantes: 540,
+    estado: 'draft',
+    fechaCreacion: '2025-01-25',
+    precio: 179,
+    imagen: 'https://images.unsplash.com/photo-1586717791821-3f44a5638d48?q=80&w=2070&auto=format&fit=crop'
+  },
+  {
+    id: 5,
+    nombre: 'DevOps con Docker y Kubernetes',
+    descripcion: 'Automatiza despliegues y gestiona contenedores a escala empresarial.',
+    instructor: 'James Wilson',
+    nivel: 'advanced',
+    duracion: 90,
+    estudiantes: 320,
+    estado: 'draft',
+    fechaCreacion: '2025-01-28',
+    precio: 349,
+    imagen: 'https://images.unsplash.com/photo-1667372393119-c81c0cda0c18?q=80&w=2070&auto=format&fit=crop'
+  },
+  {
+    id: 6,
+    nombre: 'Ethical Hacking: Fundamentos',
+    descripcion: 'Comprende las bases de la seguridad ofensiva y cómo proteger sistemas.',
+    instructor: 'Robert Taylor',
+    nivel: 'beginner',
+    duracion: 50,
+    estudiantes: 980,
+    estado: 'published',
+    fechaCreacion: '2024-10-05',
+    precio: 229,
+    imagen: 'https://images.unsplash.com/photo-1563206767-5b18f218e8de?q=80&w=2069&auto=format&fit=crop'
+  },
+  {
+    id: 7,
+    nombre: 'Marketing Digital para Tech',
+    descripcion: 'Estrategias de crecimiento para productos tecnológicos y SaaS.',
+    instructor: 'Emily Davis',
+    nivel: 'intermediate',
+    duracion: 40,
+    estudiantes: 0,
+    estado: 'draft',
+    fechaCreacion: '2025-01-30',
+    precio: 149,
+    imagen: 'https://images.unsplash.com/photo-1533750516457-a7f992034fec?q=80&w=2076&auto=format&fit=crop'
+  },
+  {
+    id: 8,
+    nombre: 'Arquitectura de Microservicios',
+    descripcion: 'Diseña sistemas escalables y resilientes utilizando patrones modernos.',
+    instructor: 'David Kim',
+    nivel: 'advanced',
+    duracion: 100,
+    estudiantes: 450,
+    estado: 'published',
+    fechaCreacion: '2024-09-15',
+    precio: 399,
+    imagen: 'https://images.unsplash.com/photo-1558494949-efc02570fbc9?q=80&w=2068&auto=format&fit=crop'
+  }
+];
